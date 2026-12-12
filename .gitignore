@@ -1,0 +1,21 @@
+# Environment variables & secrets
+.env
+
+# Virtual environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Vector store & local artifacts
+chroma_db/
+.chroma/
+
+# OS files
+.DS_Store
+
+.venv/
+.env
+__pycache__/
+.pytest_cache/
